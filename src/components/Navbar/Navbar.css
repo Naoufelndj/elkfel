@@ -1,0 +1,138 @@
+/* ===== Base Navbar ===== */
+.navbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-1-5) var(--space-5);
+  z-index: 1000;
+  background-color: transparent;
+  transition: 0.8s;
+}
+
+.navbar.scrolled {
+  background-color: var(--white);
+  padding: 1px var(--space-2);
+  box-shadow: var(--shadow);
+  border-bottom: 0.1px solid #cccccc;
+}
+
+.navbar.hide {
+  transform: translateY(-100%);
+}
+
+/* Logo */
+.navbar .logo {
+  display: flex;
+}
+
+.navbar .logo img {
+  width: 78px;
+  transition: 0.3s;
+}
+
+.navbar.scrolled .logo img {
+  width: 74px;
+  transform: scale(0.85);
+}
+
+/* Nav links - desktop */
+.navbar .nav-links {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-8);
+  transition: 0.6s;
+}
+
+.navbar.scrolled .nav-links {
+  gap: var(--space-10);
+}
+
+.navbar .nav-links a {
+  font-family: var(--font-secondary);
+  color: var(--white);
+  font-size: var(--font-md);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  transition: 0.6s;
+}
+
+.navbar .nav-links a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 0.67px;
+  background-color: var(--gold);
+  transform: scale(0);
+  transform-origin: right;
+  transition: 0.4s;
+}
+
+.navbar .nav-links a:hover::before {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.navbar.scrolled .nav-links a {
+  color: var(--text);
+}
+
+/* Hamburger - hidden on desktop */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;
+  height: 16px;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.hamburger .line {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: var(--white);
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* ===== Responsive - mobile only ===== */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar .nav-links {
+    position: fixed;
+    top: 0;
+    left: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-8);
+    background-color: var(--white);
+    width: 100%;
+    height: 100vh;
+    padding-top: 0;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 1050;
+  }
+
+  .navbar .nav-links.open {
+    transform: translateX(0);
+  }
+
+  .navbar .nav-links a {
+    color: var(--text);
+    font-size: 1.5rem;
+  }
+}

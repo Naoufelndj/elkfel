@@ -1,0 +1,178 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.26),
+    rgba(0, 0, 0, 0.26),
+    rgba(0, 0, 0, 0.26)
+  );
+  z-index: 0;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  background-attachment: fixed;
+}
+
+.hero .content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero .content h1 {
+  font-family: var(--font-bold);
+  color: var(--white);
+  font-size: var(--font-6xl);
+  margin-bottom: var(--space-0-5);
+}
+
+.hero .content h2 {
+  font-family: var(--font-main);
+  color: var(--white);
+  font-size: var(--font-5xl);
+  font-weight: var(--font-normal);
+  margin-bottom: var(--space-5);
+}
+
+/* SOCIAL */
+.hero .social {
+  position: absolute;
+  bottom: var(--space-2);
+  right: var(--space-2);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-1);
+  z-index: 10;
+}
+
+.hero .social a {
+  display: flex;
+  cursor: pointer;
+}
+
+.hero .social .social-link {
+  position: relative;
+  display: block;
+  width: 38px;
+  height: 38px;
+  overflow: hidden;
+}
+
+.hero .social .icon-front,
+.hero .social .icon-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero .social .icon-back {
+  top: 0;
+  left: 0;
+}
+
+.hero .social .social-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* CONTACT */
+.hero .contact {
+  position: absolute;
+  bottom: var(--space-2);
+  left: var(--space-2);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: var(--space-1-5);
+  z-index: 10;
+}
+
+.hero .contact a {
+  display: flex;
+  cursor: pointer;
+}
+
+.hero .contact .contact-link {
+  position: relative;
+  display: block;
+  width: 38px;
+  height: 38px;
+  overflow: hidden;
+}
+
+.hero .contact .icon-front,
+.hero .contact .icon-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero .contact .icon-back {
+  top: 0;
+  left: 0;
+}
+
+.hero .contact .contact-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hero .content {
+  will-change: transform, opacity;
+}
+
+.social-link .icon-front,
+.social-link .icon-back {
+  will-change: transform;
+}
+
+@media (max-width: 768px) {
+  .hero .content h1 {
+    font-size: var(--font-4xl);
+  }
+
+  .hero .content h2 {
+    font-size: var(--font-2xl);
+    margin-bottom: var(--space-3);
+  }
+
+  .hero .social,
+  .hero .contact {
+    gap: var(--space-1);
+    bottom: var(--space-1);
+    left: var(--space-1);
+    right: var(--space-1);
+  }
+
+  .hero .social .social-link,
+  .hero .contact .contact-link {
+    width: 32px;
+    height: 32px;
+  }
+}

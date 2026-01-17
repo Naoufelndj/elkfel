@@ -1,0 +1,117 @@
+.featured {
+  padding: var(--space-12) 2%;
+  background-color: var(--white);
+}
+
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-12);
+}
+
+.property-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  cursor: none;
+}
+
+.property-image {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+}
+
+.property-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.property-card:hover .property-image img {
+  transform: scale(1.1);
+}
+
+.property-image .type {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 110%;
+  background: var(--white);
+  opacity: 0.8;
+  text-align: center;
+  padding: var(--space-2);
+  transform: translateY(100%);
+  transition: 0.3s;
+}
+
+.property-image .type p {
+  font-family: var(--font-secondary);
+  color: var(--text);
+  font-size: var(--font-md);
+  text-transform: uppercase;
+}
+
+.property-card:hover .type {
+  transform: translateY(0);
+}
+
+.property-content {
+  padding-block: var(--space-2);
+}
+
+.property-content h3 {
+  font-family: var(--font-title);
+  color: var(--navy);
+  font-size: var(--font-xl);
+  font-weight: var(--font-normal);
+  line-height: 1.5;
+  margin-bottom: var(--space-2);
+  width: 90%;
+}
+
+.property-location {
+  font-family: var(--font-secondary);
+  color: var(--text);
+  font-size: var(--font-md);
+}
+
+.featured .cta-button {
+  display: flex;
+  margin-inline: auto;
+  width: 30%;
+  text-align: center;
+}
+
+.property-card {
+  will-change: transform, opacity;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .properties-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .property-card .property-image {
+    height: 200px;
+  }
+
+  .property-content h3 {
+    font-size: var(--font-xl);
+  }
+
+  .property-location {
+    font-size: var(--font-sm);
+  }
+
+  .featured .cta-button {
+    width: 90%;
+  }
+}

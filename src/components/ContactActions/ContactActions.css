@@ -1,0 +1,98 @@
+.contact-actions {
+  background-color: var(--white);
+  padding: var(--space-4) 2% var(--space-12);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-actions .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.contact-actions .line {
+  height: 32px;
+  width: 0.67px;
+  background-color: var(--gray);
+}
+
+.contact-actions .social,
+.contact-actions .contact {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: var(--space-4);
+  z-index: 10;
+}
+
+.contact-actions .social a,
+.contact-actions .contact a {
+  display: flex;
+  cursor: pointer;
+}
+
+.contact-actions .social .social-link,
+.contact-actions .contact .social-link {
+  position: relative;
+  display: block;
+  width: 42px;
+  height: 42px;
+  overflow: hidden;
+}
+
+.contact-actions .social .icon-front,
+.contact-actions .contact .icon-front,
+.contact-actions .social .icon-back,
+.contact-actions .contact .icon-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-actions .social .icon-back,
+.contact-actions .contact .icon-back {
+  top: 0;
+  left: 0;
+}
+
+.contact-actions .social .social-link img,
+.contact-actions .contact .social-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-actions {
+    padding: var(--space-4) 4% var(--space-8);
+  }
+
+  .contact-actions .container {
+    flex-direction: column;
+    gap: var(--space-6);
+    align-items: center;
+  }
+
+  .contact-actions .line {
+    display: none;
+  }
+
+  .contact-actions .social,
+  .contact-actions .contact {
+    justify-content: center;
+    gap: var(--space-3);
+  }
+
+  .contact-actions .social .social-link,
+  .contact-actions .contact .social-link {
+    width: 36px;
+    height: 36px;
+  }
+}

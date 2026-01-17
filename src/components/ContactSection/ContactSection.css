@@ -1,0 +1,213 @@
+.contact-section {
+  padding: var(--space-12) 2%;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-6);
+}
+
+/* INFO */
+
+.contact-info {
+  width: 50%;
+}
+
+.contact-info h2 {
+  font-family: var(--font-main);
+  color: var(--navy);
+  font-size: var(--font-4xl);
+  font-weight: var(--font-normal);
+  margin-bottom: var(--space-3);
+}
+
+.contact-info .info-box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  margin-bottom: var(--space-3);
+}
+
+.contact-info .info-box .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  background-color: var(--gold);
+  border-radius: var(--radius-50);
+}
+
+.contact-info .info-box .icon img {
+  width: 55%;
+}
+
+.contact-info .info-box p {
+  font-family: var(--font-secondary);
+  color: var(--text);
+  font-size: var(--font-md);
+}
+
+/* FORM */
+
+.contact-form-wrapper {
+  width: 50%;
+}
+
+.contact-form-wrapper form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.form-row {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.form-field {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.input-field input {
+  width: 100%;
+  height: 52px;
+  padding-top: 24px;
+  border: none;
+  border-bottom: 1px solid var(--gray);
+  outline: none;
+  font-family: var(--font-secondary);
+  font-size: var(--font-md);
+  color: var(--text);
+  background: transparent;
+}
+
+.input-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  font-family: var(--font-secondary);
+  font-size: var(--font-md);
+  color: var(--black);
+  border-bottom: 1px solid var(--gray);
+}
+
+.input-placeholder {
+  position: absolute;
+  bottom: 6px;
+  left: 0;
+  font-family: var(--font-secondary);
+  font-size: var(--font-md);
+  color: var(--text);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.input-label::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  border-bottom: 1px solid var(--gold);
+  transform: translateX(-100%);
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.input-field input:focus + .input-label .input-placeholder,
+.input-field input:valid + .input-label .input-placeholder {
+  transform: translateY(-150%);
+  font-size: var(--font-sm);
+}
+
+.input-field input:focus + .input-label::after,
+.input-field input:valid + .input-label::after {
+  transform: translateX(0);
+}
+
+/* TEXTAREA */
+.input-field textarea {
+  width: 100%;
+  min-height: 120px;
+  padding-top: 24px;
+  resize: vertical;
+  border: none;
+  border-bottom: 0.67px solid var(--gray);
+  outline: none;
+  font-family: var(--font-secondary);
+  font-size: var(--font-md);
+  color: var(--text);
+  background: transparent;
+  overflow: hidden;
+}
+
+.textarea-field textarea:focus + .input-label .input-placeholder,
+.textarea-field textarea:valid + .input-label .input-placeholder {
+  transform: translateY(-16px);
+  font-size: var(--font-sm);
+}
+
+.input-field textarea:focus + .input-label::after,
+.input-field textarea:valid + .input-label::after {
+  transform: translateX(0);
+}
+
+.textarea-field .input-placeholder {
+  top: 16px;
+  bottom: auto;
+}
+
+/* BUTTON */
+.submit-button {
+  width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: var(--space-8) 4%;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-6);
+  }
+
+  .contact-info,
+  .contact-form-wrapper {
+    width: 100%;
+  }
+
+  .contact-info h2 {
+    font-size: var(--font-2xl);
+    margin-bottom: var(--space-4);
+  }
+
+  .contact-info .info-box {
+    margin-bottom: var(--space-4);
+  }
+
+  .contact-info .info-box p {
+    font-size: var(--font-md);
+    line-height: 1.5;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .input-field input,
+  .textarea-field textarea {
+    font-size: var(--font-sm);
+  }
+}

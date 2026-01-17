@@ -1,0 +1,11 @@
+.about .cta .image {
+  right: 0;
+  top: 0;
+}
+
+.about .cta .background-title {
+  left: 0;
+  transform: rotate(270deg);
+  transform-origin: top left;
+  bottom: -120px;
+}

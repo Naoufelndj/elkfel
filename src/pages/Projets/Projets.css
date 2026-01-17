@@ -1,0 +1,11 @@
+.projets .cta .image {
+  left: 0;
+  bottom: 0;
+}
+
+.projets .cta .background-title {
+  right: 0;
+  transform: rotate(90deg);
+  transform-origin: top right;
+  bottom: -40px;
+}

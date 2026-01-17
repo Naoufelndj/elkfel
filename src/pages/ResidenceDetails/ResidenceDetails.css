@@ -1,0 +1,213 @@
+.residence-details {
+  background-color: var(--white);
+  padding: 160px 2% var(--space-6);
+}
+
+.residence-details .title {
+  font-family: var(--font-title);
+  color: var(--navy);
+  font-size: 40px;
+  font-weight: var(--font-normal);
+  margin-bottom: var(--space-4);
+}
+
+.residence-details .thumbnail {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: var(--space-2);
+}
+
+.residence-details .thumbnail .image {
+  width: 78%;
+  height: 470px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  display: flex;
+}
+
+.residence-details .thumbnail .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.residence-details .thumbnail .link {
+  width: 22%;
+}
+
+.residence-details .thumbnail .contact {
+  width: 100%;
+  height: 470px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  display: flex;
+  cursor: none;
+}
+
+.residence-details .thumbnail .contact img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.residence-details .row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding-top: var(--space-3);
+  margin-bottom: var(--space-10);
+}
+
+.residence-details .row .card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1-5);
+}
+
+.residence-details .row .card .icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--black);
+  border-radius: var(--radius-50);
+}
+
+.residence-details .row .card .icon img {
+  width: 55%;
+}
+
+.residence-details .row .card .content p {
+  font-family: var(--font-secondary);
+  color: var(--text);
+  font-size: var(--font-sm);
+  margin-bottom: var(--space-0-5);
+}
+
+.residence-details .row .card .content h3 {
+  font-family: var(--font-main);
+  color: var(--navy);
+  font-size: var(--font-lg);
+  font-weight: var(--font-normal);
+}
+
+.residence-details .informations {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-12);
+  margin-bottom: var(--space-12);
+}
+
+.residence-details .informations .left {
+  width: 50%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6) 0;
+}
+
+.residence-details .informations .spec {
+  width: 70%;
+}
+
+.residence-details .informations .spec h3 {
+  font-family: var(--font-title);
+  color: var(--black);
+  font-size: var(--font-2xl);
+  font-weight: var(--font-normal);
+  margin-bottom: var(--space-1);
+}
+
+.residence-details .informations .spec p {
+  font-family: var(--font-secondary);
+  color: var(--text);
+  font-size: var(--font-sm);
+}
+
+.residence-details .right {
+  width: 50%;
+}
+
+.residence-details .right p {
+  font-family: var(--font-secondary);
+  color: var(--text);
+  font-size: var(--font-md);
+  line-height: 1.6;
+  margin-bottom: var(--space-2);
+  width: 75%;
+}
+
+.residence-details .right ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2-5);
+}
+
+.residence-details .right li {
+  font-family: var(--font-secondary);
+  color: var(--text);
+  font-size: var(--font-md);
+  padding-left: var(--space-3);
+  position: relative;
+}
+
+.residence-details .right li::before {
+  content: "◉";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--font-sm);
+  color: var(--gold);
+}
+
+/* GALLERY */
+.residence-gallery {
+  position: relative;
+}
+
+.residence-gallery h3 {
+  font-family: var(--font-main);
+  color: var(--navy);
+  font-size: var(--font-2xl);
+  font-weight: var(--font-normal);
+  margin-bottom: var(--space-3);
+}
+
+.residence-gallery .swiper {
+  padding-bottom: var(--space-8);
+}
+
+.gallery-image {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.gallery-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.residence-gallery .swiper-button-prev,
+.residence-gallery .swiper-button-next {
+  color: var(--black);
+  top: auto;
+  bottom: 10px;
+  transform: translateY(-30px);
+}
+
+.residence-gallery .swiper-pagination {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-secondary);
+  color: var(--black);
+  font-size: var(--font-md);
+}

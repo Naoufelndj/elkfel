@@ -1,0 +1,10 @@
+.properties .cta .image {
+  left: 0;
+  top: var(--space-6);
+}
+
+.properties .cta .background-title {
+  transform: rotate(0deg);
+  right: var(--space-2);
+  bottom: 0;
+}

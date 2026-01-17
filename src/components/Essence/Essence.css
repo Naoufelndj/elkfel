@@ -1,0 +1,122 @@
+.essence {
+  background-color: var(--white);
+  padding: var(--space-12) 0;
+}
+
+.essence .container {
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-8);
+}
+
+.essence .left {
+  width: 38%;
+  height: 550px;
+  background: url(../../assets/images/Projets/Essence/image.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.essence .right {
+  width: 62%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.essence .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 80%;
+  position: relative;
+  height: 100%;
+}
+
+.essence .content h2 {
+  font-family: var(--font-main);
+  font-size: var(--font-4xl);
+  font-weight: var(--font-normal);
+  margin-bottom: var(--space-3);
+  width: 70%;
+  transform: translateX(-150px);
+  background: linear-gradient(to right, var(--white) 21.5%, var(--navy) 21.5%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.essence .content p {
+  font-family: var(--font-secondary);
+  color: var(--text);
+  font-size: var(--font-lg);
+  line-height: 1.7;
+}
+
+.essence .content h3 {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  font-family: var(--font-main);
+  color: var(--black);
+  font-size: var(--font-md);
+  font-weight: var(--font-normal);
+  font-style: italic;
+}
+
+.essence h2,
+.essence .p {
+  will-change: opacity, transform;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .essence {
+    padding: var(--space-8) 0;
+  }
+
+  .essence .container {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .essence .left,
+  .essence .right {
+    width: 100%;
+  }
+
+  .essence .left {
+    height: 320px;
+  }
+
+  .essence .content {
+    width: 100%;
+    align-items: flex-start;
+    padding: 0 6%;
+  }
+
+  .essence .content h2 {
+    font-size: var(--font-3xl);
+    width: 100%;
+    transform: translateX(0) translateY(-110px) !important;
+    background: linear-gradient(to bottom, var(--white) 50%, var(--navy) 50%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: var(--space-1);
+  }
+
+  .essence .content p {
+    font-size: var(--font-md);
+    width: 90%;
+    margin-top: -90px;
+  }
+
+  .essence .content h3 {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    margin-top: var(--space-4);
+    font-size: var(--font-md);
+  }
+}

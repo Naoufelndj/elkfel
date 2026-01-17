@@ -1,0 +1,151 @@
+:root {
+  --gold: #cca761;
+  --navy: #001f3f;
+  --navy-hover: #00162e;
+  --black: #000;
+  --text: #333333;
+  --white: #fcfcfc;
+  --white2: #fafafa;
+  --gray: #ccc;
+  --gray-border: #e5e7eb;
+
+  --shadow: rgba(99, 99, 99, 0.1) 0px 2px 8px 0px;
+
+  --gradient: linear-gradient(135deg, #e8c785 0%, #d9b771 50%, #b2954c 100%);
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-7: 56px;
+  --space-8: 64px;
+  --space-9: 72px;
+  --space-10: 80px;
+  --space-11: 88px;
+  --space-12: 94px;
+
+  --space-0-5: 4px;
+  --space-1-5: 12px;
+  --space-2-5: 20px;
+  --space-3-5: 28px;
+
+  --font-xs: 13px;
+  --font-sm: 15px;
+  --font-md: 16px;
+  --font-lg: 20px;
+  --font-xl: 24px;
+  --font-2xl: 32px;
+  --font-3xl: 48px;
+  --font-4xl: 56px;
+  --font-5xl: 64px;
+  --font-6xl: 72px;
+
+  --font-normal: 400;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-25: 25px;
+  --radius-50: 50%;
+
+  --font-main: "roca-two";
+  --font-secondary: "Aeonik";
+  --font-title: "Aeonik";
+  --font-bold: "Inter Bold";
+  --font-outlined: "bebas neue";
+}
+
+@font-face {
+  font-family: "roca-two";
+  src: url(../assets/font/Roca-two/fonts/fonnts.com-Roca_Two_Thin.ttf);
+}
+
+@font-face {
+  font-family: "Aeonik";
+  src: url(../assets/font/aeonik/fonts/fonnts.com-Aeonik-Regular.ttf);
+}
+
+@font-face {
+  font-family: "Aeonik";
+  src: url(../assets/font/aeonik/fonts/fonnts.com-Aeonik-Regular.ttf);
+}
+
+@font-face {
+  font-family: "Inter Bold";
+  src: url(../assets/font/Inter/static/Inter_18pt-Bold.ttf);
+}
+
+@font-face {
+  font-family: "bebas neue";
+  src: url(../assets/font/Bebas_Neue/BebasNeue-Regular.ttf);
+}
+
+/* MAIN BUTTON */
+.main-button {
+  background-color: transparent;
+  padding: var(--space-1-5) var(--space-3);
+  font-family: var(--font-main);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  font-size: var(--font-lg);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  z-index: 1;
+  position: relative;
+  transition: 0.4s;
+}
+
+.main-button::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 0;
+  background-color: var(--gold);
+  z-index: -1;
+  transition: 0.4s;
+}
+
+.main-button:hover::before {
+  height: 100%;
+}
+
+.main-button:hover {
+  color: var(--black);
+}
+
+/* SECONDARY BUTTON */
+.secondary-button {
+  background-color: var(--navy);
+  padding: var(--space-1-5) var(--space-3);
+  font-family: var(--font-main);
+  color: var(--white);
+  border: 1px solid var(--navy);
+  font-size: var(--font-lg);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  z-index: 1;
+  position: relative;
+  transition: 0.4s;
+}
+
+.secondary-button::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 0;
+  background-color: var(--navy-hover);
+  z-index: -1;
+  transition: 0.4s;
+}
+
+.secondary-button:hover::before {
+  height: 100%;
+}

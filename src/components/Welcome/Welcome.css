@@ -1,0 +1,68 @@
+/* ===== Base Welcome ===== */
+.welcome {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 120px 2% 260px;
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url(../../assets/images/Welcome/5.webp);
+  background-position: center;
+  background-size: cover;
+  filter: blur(5px) brightness(0.7);
+  transform: scale(1.1);
+  z-index: 0;
+}
+
+.welcome .content {
+  width: 80%;
+}
+
+.welcome .content p {
+  font-family: var(--font-main);
+  font-size: var(--font-3xl);
+  line-height: 1.4;
+  position: relative;
+  z-index: 10;
+  color: var(--white);
+}
+
+.welcome .content p span {
+  text-transform: uppercase;
+}
+
+.welcome .background-title {
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-45%);
+  color: transparent;
+  mix-blend-mode: difference;
+}
+
+.welcome .content {
+  will-change: transform, opacity;
+}
+
+@media (max-width: 768px) {
+  .welcome {
+    padding: 80px 2% 180px;
+  }
+
+  .welcome .content p {
+    font-size: var(--font-2xl);
+    line-height: 1.5;
+  }
+
+  .welcome .background-title {
+    bottom: 2%;
+    font-size: 90px;
+    transform: translateX(-50%);
+  }
+}
