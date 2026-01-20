@@ -58,7 +58,7 @@ function ContactActions() {
           {/* Call */}
           <motion.div variants={itemVariants}>
             <motion.a
-              href="https://www.facebook.com/elkfelpromotion"
+              href="tel:0561639985"
               className="social-link"
               initial="initial"
               whileHover="hovered"
@@ -88,7 +88,7 @@ function ContactActions() {
           {/* WhatsApp */}
           <motion.div variants={itemVariants}>
             <motion.a
-              href="https://www.instagram.com/elkfelpromotion"
+              href="https://wa.me/213561639985"
               className="social-link"
               initial="initial"
               whileHover="hovered"
@@ -118,7 +118,7 @@ function ContactActions() {
           {/* Email */}
           <motion.div variants={itemVariants}>
             <motion.a
-              href="https://www.facebook.com/elkfelpromotion"
+              href="mailto:elkfelpromotion@gmail.com"
               className="social-link"
               initial="initial"
               whileHover="hovered"
@@ -159,7 +159,7 @@ function ContactActions() {
           {/* Facebook */}
           <motion.div variants={itemVariants}>
             <motion.a
-              href="https://www.facebook.com/elkfelpromotion"
+              href="https://www.facebook.com/profile.php?id=61579367711998"
               className="social-link"
               initial="initial"
               whileHover="hovered"
@@ -189,7 +189,7 @@ function ContactActions() {
           {/* Instagram */}
           <motion.div variants={itemVariants}>
             <motion.a
-              href="https://www.instagram.com/elkfelpromotion"
+              href="https://www.instagram.com/elkfelpromotionimmobiliere/"
               className="social-link"
               initial="initial"
               whileHover="hovered"

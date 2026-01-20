@@ -168,6 +168,10 @@ function ResidenceDetails() {
               delay: 4000,
               disableOnInteraction: false,
             }}
+            breakpoints={{
+              0: { slidesPerView: 1 },
+              768: { slidesPerView: 2 },
+            }}
           >
             {residence.images.map((img, i) => (
               <SwiperSlide key={i}>

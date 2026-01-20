@@ -83,7 +83,7 @@ function Hero() {
         transition={{ delay: 1.8, duration: 0.6 }}
       >
         <motion.a
-          href="https://www.facebook.com/elkfelpromotion"
+          href="https://www.facebook.com/profile.php?id=61579367711998"
           className="social-link"
           initial="initial"
           whileHover="hovered"
@@ -109,7 +109,7 @@ function Hero() {
         </motion.a>
 
         <motion.a
-          href="https://www.instagram.com/elkfelpromotion"
+          href="https://www.instagram.com/elkfelpromotionimmobiliere/"
           className="social-link"
           initial="initial"
           whileHover="hovered"

@@ -211,3 +211,45 @@
   color: var(--black);
   font-size: var(--font-md);
 }
+
+@media (max-width: 768px) {
+  .property-details {
+    padding: 140px 5% var(--space-6);
+  }
+
+  .property-details .thumbnail {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .property-details .thumbnail .image {
+    width: 100%;
+  }
+
+  .property-details .thumbnail .contact {
+    display: none;
+  }
+
+  .property-details .row {
+    flex-direction: column;
+    gap: var(--space-4);
+    justify-content: center;
+    align-items: flex-start;
+    display: flex;
+    padding-top: var(--space-2);
+  }
+
+  .property-details .informations {
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .property-details .informations .left,
+  .property-details .informations .right {
+    width: 100%;
+  }
+
+  .property-details .right p {
+    width: 100%;
+  }
+}

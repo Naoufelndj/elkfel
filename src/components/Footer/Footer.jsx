@@ -1,5 +1,6 @@
 import "./Footer.css";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 import logo from "../../assets/logo/logo.webp";
 
@@ -61,12 +62,12 @@ function Footer() {
               {
                 icon: facebookIcon,
                 iconGold: facebookGoldIcon,
-                href: "https://www.facebook.com/elkfelpromotion",
+                href: "https://www.facebook.com/profile.php?id=61579367711998",
               },
               {
                 icon: instaIcon,
                 iconGold: instaGoldIcon,
-                href: "https://www.instagram.com/elkfelpromotion",
+                href: "https://www.instagram.com/elkfelpromotionimmobiliere/",
               },
             ].map((social, i) => (
               <motion.a
@@ -105,13 +106,21 @@ function Footer() {
             custom={3}
             variants={rightVariants}
           >
-            {["Accueil", "À Propos", "Localités", "Projets", "Contact"].map(
-              (link, i) => (
-                <li key={i}>
-                  <a href="#">{link}</a>
-                </li>
-              )
-            )}
+            <li>
+              <Link to="/">Accueil</Link>
+            </li>
+            <li>
+              <Link to="/about">À Propos</Link>
+            </li>
+            <li>
+              <Link to="/localites">Localités</Link>
+            </li>
+            <li>
+              <Link to="/projets">Projets</Link>
+            </li>
+            <li>
+              <Link to="/contact">Contact</Link>
+            </li>
           </motion.ul>
 
           <motion.ul
@@ -121,15 +130,22 @@ function Footer() {
           >
             <li>
               <img src={callIcon} alt="call" />
-              <a href="#">0550545056 / 0561639985</a>
+              <a href="tel:0550545056">0550545056</a> /{" "}
+              <a href="tel:0561639985">0561639985</a>
             </li>
             <li>
               <img src={emailIcon} alt="email" />
-              <a href="#">elkfelpromotion@gmail.com</a>
+              <a href="mailto:elkfelpromotion@gmail.com">
+                elkfelpromotion@gmail.com
+              </a>
             </li>
             <li>
               <img src={locationIcon} alt="location" />
-              <a href="#">
+              <a
+                href="https://www.google.com/maps/place/Bir+Mourad+Raïs,+Alger"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Bt BA - 1er étage, immeuble de province, Bir Mourad Raïs, Alger
               </a>
             </li>
