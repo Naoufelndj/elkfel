@@ -1,6 +1,6 @@
 import "./Projets.css";
 
-import heroBackground from "../../assets/images/Projets/hero.webp";
+import heroVideo from "../../assets/videos/header/projets.mp4";
 
 import Header from "../../components/Header/Header";
 import Layout from "../../layout/Layout";
@@ -14,11 +14,7 @@ function Projets() {
   return (
     <div className="projets">
       <Layout>
-        <Header
-          title={"Espaces"}
-          title2={"Résidentiels"}
-          background={heroBackground}
-        />
+        <Header title={"Espaces"} title2={"Résidentiels"} video={heroVideo} />
         <ResidencesFilter />
         <ResidencesSlider />
         <Essence />

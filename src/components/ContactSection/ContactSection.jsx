@@ -27,7 +27,12 @@ const itemVariants = {
 };
 
 function ContactForm() {
-  const [form, setForm] = useState({ name: "", email: "", message: "" });
+  const [form, setForm] = useState({
+    name: "",
+    email: "",
+    message: "",
+    purpose: "",
+  });
   const [loading, setLoading] = useState(false);
 
   const handleChange = (e) => {
@@ -45,6 +50,7 @@ function ContactForm() {
         {
           name: form.name,
           email: form.email,
+          purpose: form.purpose,
           message: form.message,
           title: "Nouveau message d'un client",
         },
@@ -111,30 +117,48 @@ function ContactForm() {
         {/* RIGHT SIDE – form */}
         <div className="contact-form-wrapper">
           <form onSubmit={handleSubmit}>
-            <div className="form-field input-field">
-              <input
-                type="text"
-                name="name"
-                value={form.name}
-                onChange={handleChange}
-                required
-              />
-              <label className="input-label">
-                <span className="input-placeholder">Nom complet</span>
-              </label>
+            <div className="form-row">
+              <div className="form-field input-field">
+                <input
+                  type="text"
+                  name="name"
+                  value={form.name}
+                  onChange={handleChange}
+                  required
+                />
+                <label className="input-label">
+                  <span className="input-placeholder">Nom complet</span>
+                </label>
+              </div>
+
+              <div className="form-field input-field">
+                <input
+                  type="email"
+                  name="email"
+                  value={form.email}
+                  onChange={handleChange}
+                  required
+                />
+                <label className="input-label">
+                  <span className="input-placeholder">Adresse email</span>
+                </label>
+              </div>
             </div>
 
-            <div className="form-field input-field">
-              <input
-                type="email"
-                name="email"
-                value={form.email}
+            <div className="form-field select-field">
+              <select
+                name="purpose"
+                value={form.purpose}
                 onChange={handleChange}
                 required
-              />
-              <label className="input-label">
-                <span className="input-placeholder">Adresse email</span>
-              </label>
+              >
+                <option value="" disabled hidden>
+                  Objet de la demande
+                </option>
+                <option value="contact">contact</option>
+                <option value="buy">Acheter</option>
+                <option value="sell">Vendre</option>
+              </select>
             </div>
 
             <div className="form-field input-field textarea-field">

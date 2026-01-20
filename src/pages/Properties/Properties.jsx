@@ -1,7 +1,7 @@
 import "./Properties.css";
 import Layout from "../../layout/Layout";
 
-import heroBackground from "../../assets/images/Localités/hero.webp";
+import heroVideo from "../../assets/videos/header/localités.mp4";
 
 import Header from "../../components/Header/Header";
 import PropertiesFilter from "../../components/PropertiesFilter/PropertiesFilter";
@@ -13,11 +13,7 @@ function Properties() {
   return (
     <div className="properties">
       <Layout>
-        <Header
-          title={"Localités"}
-          title2={"Elégantes"}
-          background={heroBackground}
-        />
+        <Header title={"Localités"} title2={"Elégantes"} video={heroVideo} />
         <PropertiesFilter />
         <PropertiesSlider />
         <Vision />

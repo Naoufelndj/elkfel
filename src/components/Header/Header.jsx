@@ -1,19 +1,20 @@
 import "./Header.css";
 import { motion } from "framer-motion";
 
-function Header({ title, title2, background }) {
+function Header({ title, title2, video }) {
   return (
-    <section
-      className="header"
-      id="header"
-      style={{
-        background: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${background})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundRepeat: "no-repeat",
-        backgroundAttachment: "fixed",
-      }}
-    >
+    <section className="header" id="header">
+      <video
+        className="header-video"
+        src={video}
+        autoPlay
+        muted
+        loop
+        playsInline
+      />
+
+      <div className="header-overlay" />
+
       <h1>
         <motion.span
           initial={{ x: -100, opacity: 0.5, scale: 0.8 }}
@@ -22,7 +23,9 @@ function Header({ title, title2, background }) {
         >
           {title}
         </motion.span>
+
         <br />
+
         <motion.span
           initial={{ x: 100, opacity: 0.5, scale: 0.8 }}
           animate={{ x: 50, opacity: 1, scale: 1 }}

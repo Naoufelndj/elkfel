@@ -16,7 +16,7 @@ const teamMembers = [
     name: "Youcef Hamadou",
     image: youcef,
     role: "Directeur Commercial",
-    bio: "Avec plus de 15 ans d'expérience dans l'immobilier de luxe, Youcef dirige notre équipe avec passion et expertise.",
+    bio: "Avec plus de 4 ans d'expérience dans l'immobilier de luxe, Youcef dirige notre équipe avec passion et expertise.",
     side: "left",
   },
   {
@@ -40,7 +40,7 @@ const teamMembers = [
     name: "Mehdi",
     image: mehdi,
     role: "Spécialiste en Digital Marketing",
-    bio: "Mehdi avec plus de 5 ans d'expérience dans le domaine Marketing et Infographie.",
+    bio: "Mehdi avec plus de 3 ans d'expérience dans le domaine Marketing et Infographie.",
     side: "right",
   },
 ];
@@ -82,7 +82,7 @@ function Team() {
 
         <div className="content">
           <h2>Nassim Elkfel</h2>
-          <h3>Directeur de l'agence immobilière</h3>
+          <h3>Mr le Promoteur elkfel</h3>
           <p>
             Avec une vision entrepreneuriale et une passion pour l'excellence,
             Nassim dirige ELKFEL Promotion avec détermination et expertise.

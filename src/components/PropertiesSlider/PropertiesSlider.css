@@ -3,6 +3,72 @@
   background-color: var(--white);
 }
 
+.localites-slider .container {
+  position: relative;
+}
+
+/* ARROWS */
+.localites-slider .embla__arrows {
+  position: absolute;
+  bottom: -55px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: var(--space-2);
+}
+
+.localites-slider .embla__arrow {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1.5px solid var(--navy);
+  background: transparent;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    border 0.3s ease;
+}
+
+.localites-slider .embla__arrow .arrow {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 18px;
+  height: 18px;
+  transition: opacity 0.25s ease;
+}
+
+/* Default */
+.localites-slider .arrow--light {
+  opacity: 0;
+}
+
+/* Hover */
+.localites-slider .embla__arrow:hover {
+  background: var(--navy);
+}
+
+.localites-slider .embla__arrow:hover .arrow--dark {
+  opacity: 0;
+}
+
+.localites-slider .embla__arrow:hover .arrow--light {
+  opacity: 1;
+}
+
+/* Disabled */
+.localites-slider .embla__arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .localites-slider .embla__arrows {
+    display: none;
+  }
+}
+
 .localites-slider .embla {
   overflow: hidden;
   width: 100%;

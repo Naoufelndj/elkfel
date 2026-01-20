@@ -133,6 +133,46 @@
   transform: translateX(0);
 }
 
+/* SELECT – same design as input */
+
+.select-field select {
+  width: 100%;
+  height: 52px;
+  padding-top: 24px;
+  border: none;
+  border-bottom: 1px solid var(--gray);
+  outline: none;
+  font-family: var(--font-secondary);
+  font-size: var(--font-md);
+  color: var(--text);
+  background: transparent;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* Trigger floating label when value is selected */
+.select-field select:focus + .input-label .input-placeholder,
+.select-field select:not([value=""]) + .input-label .input-placeholder {
+  transform: translateY(-150%);
+  font-size: var(--font-sm);
+}
+
+/* Gold underline animation */
+.select-field select:focus + .input-label::after,
+.select-field select:not([value=""]) + .input-label::after {
+  transform: translateX(0);
+}
+
+.select-field::after {
+  content: "˅";
+  position: absolute;
+  right: 8px;
+  bottom: 10px;
+  font-size: 14px;
+  color: var(--text);
+  pointer-events: none;
+}
+
 /* TEXTAREA */
 .input-field textarea {
   width: 100%;

@@ -8,6 +8,11 @@ import Autoplay from "embla-carousel-autoplay";
 
 import CustomCursor from "../CustomCursor/CustomCursor";
 
+import arrowLeft from "../../assets/icons/Projets/arrow-left.webp";
+import arrowLightLeft from "../../assets/icons/Projets/arrow-left-light.webp";
+import arrowRight from "../../assets/icons/Projets/arrow-right.webp";
+import arrowLightRight from "../../assets/icons/Projets/arrow-right-light.webp";
+
 function ResidencesSlider() {
   const { residences } = useContext(appContext);
   const [cursorVisible, setCursorVisible] = useState(false);
@@ -17,18 +22,26 @@ function ResidencesSlider() {
       delay: 3500,
       stopOnInteraction: false,
       stopOnMouseEnter: true,
-    })
+    }),
   );
 
-  const [emblaRef] = useEmblaCarousel(
+  const [emblaRef, emblaApi] = useEmblaCarousel(
     {
       loop: false,
       dragFree: true,
       align: "start",
       skipSnaps: false,
     },
-    [autoplay.current]
+    [autoplay.current],
   );
+
+  const scrollPrev = () => {
+    if (emblaApi) emblaApi.scrollPrev();
+  };
+
+  const scrollNext = () => {
+    if (emblaApi) emblaApi.scrollNext();
+  };
 
   return (
     <>
@@ -36,6 +49,34 @@ function ResidencesSlider() {
 
       <section className="residences-slider" id="residences-slider">
         <div className="container">
+          <div className="embla__arrows">
+            <button
+              className="embla__arrow embla__arrow--prev"
+              onClick={scrollPrev}
+              aria-label="Previous slide"
+            >
+              <img className="arrow arrow--dark" src={arrowLeft} alt="prev" />
+              <img
+                className="arrow arrow--light"
+                src={arrowLightLeft}
+                alt="prev"
+              />
+            </button>
+
+            <button
+              className="embla__arrow embla__arrow--next"
+              onClick={scrollNext}
+              aria-label="Next slide"
+            >
+              <img className="arrow arrow--dark" src={arrowRight} alt="next" />
+              <img
+                className="arrow arrow--light"
+                src={arrowLightRight}
+                alt="next"
+              />
+            </button>
+          </div>
+
           <div className="embla" ref={emblaRef}>
             <div className="embla__container">
               {residences.map((residence, index) => (

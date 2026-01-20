@@ -3,7 +3,7 @@ import "./About.css";
 import Header from "../../components/Header/Header";
 import Layout from "../../layout/Layout";
 
-import heroBackground from "../../assets/images/About/hero.webp";
+import heroVideo from "../../assets/videos/header/about.mp4";
 
 import Story from "../../components/Story/Story";
 import Values from "../../components/Values/Values";
@@ -15,11 +15,7 @@ function About() {
   return (
     <div className="about">
       <Layout>
-        <Header
-          title={"À propos"}
-          title2={"d'ELKFEL"}
-          background={heroBackground}
-        />
+        <Header title={"À propos"} title2={"d'ELKFEL"} video={heroVideo} />
         <Story />
         <Values />
         <Services />
